@@ -637,7 +637,7 @@
         "position": "94"
     },
     {
-        "card_name": "CZ12 \u2014",
+        "card_name": "CZ12 \u2014 2c Corvid Spell",
         "number": 166,
         "shape": "normal",
         "set": "FRD",
@@ -1104,84 +1104,6 @@
         "set": "FRD",
         "rotated": false,
         "position": "231"
-    },
-    {
-        "card_name": "er"
-    },
-    {
-        "card_name": "er"
-    },
-    {
-        "card_name": "er"
-    },
-    {
-        "card_name": "er"
-    },
-    "a->token",
-    {
-        "card_name": "Blessing",
-        "number": 1,
-        "shape": "token",
-        "set": "FRD",
-        "rotated": false,
-        "position": "261"
-    },
-    {
-        "card_name": "Weapon",
-        "number": 5,
-        "shape": "token",
-        "set": "FRD",
-        "rotated": false,
-        "position": "260"
-    },
-    {
-        "card_name": "Weapon",
-        "number": 6,
-        "shape": "token",
-        "set": "FRD",
-        "rotated": false,
-        "position": "274"
-    },
-    {
-        "card_name": "Weapon",
-        "number": 7,
-        "shape": "token",
-        "set": "FRD",
-        "rotated": false,
-        "position": "275"
-    },
-    {
-        "card_name": "Dog Knight",
-        "number": 2,
-        "shape": "token",
-        "set": "FRD",
-        "rotated": false,
-        "position": "277"
-    },
-    {
-        "card_name": "Bird Bard",
-        "number": 3,
-        "shape": "token",
-        "set": "FRD",
-        "rotated": false,
-        "position": "276"
-    },
-    {
-        "card_name": "Elk Citizen",
-        "number": 4,
-        "shape": "token",
-        "set": "FRD",
-        "rotated": false,
-        "position": "259"
-    },
-    {
-        "card_name": "e"
-    },
-    {
-        "card_name": "e"
-    },
-    {
-        "card_name": "e"
     },
     {
         "card_name": "er"

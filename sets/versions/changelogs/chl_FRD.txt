@@ -1,4 +1,169 @@
-﻿VERSION 2 CHANGELOG
+﻿VERSION 3 CHANGELOG
+====================
+
+CZ12 — 2c Corvid Spell added.
+
+CZ12 — removed.
+Elk Citizen removed.
+Weapon removed.
+Blessing removed.
+Weapon removed.
+Weapon removed.
+Bird Bard removed.
+Dog Knight removed.
+
+CZ01 — Elk Creature
+rules_text: [i]Contribution[/i] — Whenever another creature you control becomes tapped, if it isn't your combat phase => [i]Contribution[/i] — Whenever another creature you control becomes tapped, if it isn't your combat phase, target creature gains your choice of first strike, trample until end of turn.
+
+CZ02 — Corvidian Creature
+rules_text: Flying
+When this creature enters, create two Part tokens. [i](They're 2/1 artifacts with “{2}, Sacrifice two or more part tokens: Create a colorless Construct artifact creature token with their combined stats and abilities. Activate only as a Sorcery.”)[/i]
+Whenever you sacrifice an artifact, this creature deals 1 damage to an opponent. => Flying
+When this creature enters, create two Part tokens. [i](They're 2/1 Part artifacts with “{2}, Sacrifice two or more Parts: Create a colorless Construct artifact creature token with their combined stats and abilities. Activate only as a Sorcery.”)[/i]
+Whenever you sacrifice an artifact, this creature deals 1 damage to an opponent.
+
+CU07 — U Corvid Card 2
+rules_text: Flying, ward {1} [i](Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {1}.)[/i]
+{2}{U}, {T}: Create a Part token. [i](It's a 2/1 artifact with “{2}, Sacrifice two or more part tokens: Create a colorless Construct artifact creature token with their combined stats and abilities. Activate only as a Sorcery.”)[/i] => Flying, ward {1} [i](Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {1}.)[/i]
+{2}{U}, {T}: Create a Part token. [i](It's a 2/1 Part artifact with “{2}, Sacrifice two or more Parts: Create a colorless Construct artifact creature token with their combined stats and abilities. Activate only as a Sorcery.”)[/i]
+
+CZ06 — Elk Spell
+rules_text:  => When this enchantment enters, reveal the top four cards of your library. You may put a land or creature from among them into your hand. Put the rest on the bottom of your library in a random order.
+{1}{G}{W}{U}: Put a vigilance, reach, or +1/+1 counter on target creature you control.
+
+CZ07 — Corvidian Spell
+type: Artifact => Artifact — Part
+
+CB01 — B Canidon Card 1
+rules_text: Menace => Escort [i](Whenever this creature attacks, choose another target attacking creature with lesser power. Until end of turn, that creature gains the following abilities.)[/i]
+Menace
+
+CB02 — B Boar Card 1
+pt: 2/1 => 1/1
+
+CB03 — B Crow Card 1
+rules_text: Flying
+At the beginning of your endstep, if you control an artifact, surveil 1. [i](Look at the top card of your library. You may put it into your graveyard.)[/i] => Flying
+At the beginning of your end step, if you control an artifact, surveil 1. [i](Look at the top card of your library. You may put it into your graveyard.)[/i]
+artist:  => Kate-Venom
+
+CB05 — B Canidon Card 2
+artist:  => Kate-Venom
+
+CB04 — B Misc Card 1
+rules_text: Something w/ behold => Deathtouch
+{2}{B}, Sacrifice an artifact or creature: Draw a card. If you control three or more Towns, you gain 2 life.
+pt:  => 2/2
+
+CB08 — B Misc Card 2
+rules_text: When this creature enters, destroy target creature that was dealt damage this turn. If you control three or more towns, instead, destroy target creature. => When this creature enters, you may destroy target creature that was dealt damage this turn. If you control three or more Towns, instead, you may destroy target creature.
+
+CB09 — Imperial Sentence
+rules_text: As an additional cost to cast this spell, you may behold a Noble or an Advisor. [i](To behold a Noble or an Advisor, choose a Noble or an Advisor you control or reveal a Noble or an Advisor card from your hand.)[/i]
+Destroy target creature. If a Noble or an Advisor wasn't beheld, you lose 2 life. => As an additional cost to cast this spell, you may behold a Noble or Advisor. [i](To behold a Noble or Advisor, choose a Noble or Advisor you control or reveal a Noble or Advisor card from your hand.)[/i]
+Destroy target creature. If a Noble or an Advisor wasn't beheld, you lose 2 life.
+
+CB11 — Cornered Ferocity
+type: Sorcery => Instant
+cost: {2}{B} => {1}{B}
+artist:  => Fredrik Eriksson
+
+CB13 — B Canidon Card 4
+rules_text:  => As an additional cost to cast this spell sacrifice a creature.
+Destroy target creature.
+If the sacrificed creature was a canine, create a Weapon token. [i](Dogs, Wolves, Jackals, Coyotes, and Foxes are canines. A Weapon token is an Equipment artifact with equip {2} and “Equipped creature gets +1/+1.”)[/i]
+
+CB14 — B Boar Card 4
+artist:  => dleoblack
+
+CB15 — Corvidian Equipment
+rules_text: When this Equipment enters, create a Part Token. [i](Its a 2/1 artifact with “Sacrifice two or more part tokens: Create a colorless Construct artifact creature token with their combined stats and abilities. Activate only as a Sorcery)[/i]
+Equipped creature has “Whenever this creature deals combat damage to a player, produce.” [i](To produce, create a token that's a copy of an artifact token you control.)[/i]
+Equip {2} => When this Equipment enters, create a Part Token. [i](It's a 2/1 Part artifact with “{2}, Sacrifice two or more Parts: Create a colorless Construct artifact creature token with their combined stats and abilities. Activate only as a Sorcery.”)[/i]
+Equipped creature has “Whenever this creature deals combat damage to a player, produce.” [i](To produce, create a token that's a copy of an artifact token you control.)[/i]
+Equip {2}
+
+CZ09 — Boar Spell
+rules_text: Choose one — => Choose one — 
+• Destroy target land. It's controller may search their library for a basic land card, put it onto the battlefield tapped, then shuffle.
+• Destroy target artifact or enchantment.
+• Target creature you control fights target creature you don't control.
+
+CR04 — R Corvid Card 1
+rules_text: Flying
+When this creature enters or dies, create a Part token. [i](Its a 2/1 artifact with “{2}, Sacrifice two or more part tokens: Create a colorless Construct artifact creature token with their combined stats and abilities. Activate only as a Sorcery.)[/i] => Flying
+When this creature enters or dies, create a Part token. [i](It's a 2/1 Part artifact with “{2}, Sacrifice two or more Parts: Create a colorless Construct artifact creature token with their combined stats and abilities. Activate only as a Sorcery.”)[/i]
+
+CR11 — Cruel Smelting (Crow)
+rules_text: Cruel Smelting [i](Crow)[/i] deals 3 damage to target creature or planeswalker.
+Choose one —
+• Create a Part token. [i](It's a 2/1 artifact with “{2}, Sacrifice two or more part tokens: Create a colorless Construct artifact creature token with their combined stats and abilities. Activate only as a Sorcery.”)[/i]
+• Produce [i](Create a token that's a copy of an artifact token you control.)[/i] => Cruel Smelting [i](Crow)[/i] deals 3 damage to target creature or planeswalker.
+Choose one —
+• Create a Part token. [i](It's a 2/1 Part artifact with “{2}, Sacrifice two or more Parts: Create a colorless Construct artifact creature token with their combined stats and abilities. Activate only as a Sorcery.”)[/i]
+• Produce [i](Create a token that's a copy of an artifact token you control.)[/i]
+
+CR13 — R Corvid Card 4
+type: Artifact => Artifact — Part
+
+CZ14 — 2c Canine Enchant
+rules_text:  => {1}, {T}: Surveil 2. [i](Look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)[/i]
+{1}{B}{G}, {T}, Sacrifice this enchantment: Return target creature card from your graveyard to your hand.
+
+CG04 — G Misc. Creature 1
+rules_text: When this creature enters, create a treasure token. => When this creature enters, create a treasure token.
+{4}, {T}: Create a 1/1 green Ek Citizen creature token.
+
+CG03 — G Canidon Card 1
+rules_text: Vigilance
+Escort [i](Whenever this creature attacks, choose another target attacking creature with lesser power. Until end of turn, that creature gains the following abilities.)[/i] => Vigilance
+Escort [i](Whenever this creature attacks, choose another target attacking creature with lesser power. Until end of turn, that creature gains the following abilities.)[/i]
+Whenever this creature becomes blocked, it gets +1/+1 until end of turn.
+
+CG06 — G Elk Card 2
+rules_text: [i]Contribution[/i] — Whenever another creature you control becomes tapped, if it isn't your combat phase, => [i]Contribution[/i] — Whenever another creature you control becomes tapped, if it isn't your combat phase, put a +1/+1 counter on this creature. This ability triggers only once each turn.
+
+CG07 — G Canidon Card 2
+rules_text: Trample
+ => Trample
+When this creature enters, you gain 3 life.
+
+CG08 — G Misc. Creature 2
+rules_text: As an additional cost to cast this spell you may behold a Town or a Noble. If you do this spell costs {1} less to cast. [i](To behold a Town or a Noble, choose a Town or a Noble you control or reveal a Town or a Noble card from your hand.)[/i]
+This creature can't be blocked by more than one creature. => As an additional cost to cast this spell, you may behold a Town or a Noble. If you do this spell costs {1} less to cast. [i](To behold a Town or a Noble, choose a Town or a Noble you control or reveal a Town or a Noble card from your hand.)[/i]
+This creature can't be blocked by more than one creature.
+
+CG09 — G Canidon Card 3
+rules_text: Choose target creature you control. If its a canine, it gets +2/+2 until end of turn. Then, the chosen creature deals damage equal to its power to target creature you don't control. [i](Dogs, Wolves, Jackals, Coyotes, and Foxes are canines.)[/i] => Choose target creature you control. If it's a canine, it gets +2/+2 until end of turn. Then, the chosen creature deals damage equal to its power to target creature you don't control. [i](Dogs, Wolves, Jackals, Coyotes, and Foxes are canines.)[/i]
+
+CG11 — Imperial _
+cost: {1}{G} => {G}
+rules_text: Look at the top five cards of your library. You may reveal a creature card from among them and put it into your hand. Put the rest on the bottom of your library in a random order. => Look at the top four cards of your library. You may reveal a creature or a Town card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.
+
+CG13 — _ Fury (Boar)
+rules_text: Put a +1/+1 counter on target creature. It gains spiteful until end of turn. [i](It gains, “when this creature dies, if it wasn't a token, create a tapped and attacking token copy of it during your next declare attackers step. Sacrifice it at the end of combat.”)[/i] => Target creature gets +1/+1 and gains spiteful until end of turn. [i](When this creature dies, if it wasn't a token, create a tapped and attacking token copy of it during your next declare attackers step. Sacrifice it at the end of combat.)[/i]
+
+CG12 — G Elk Card 4
+cost: {2}{G} => {1}{G}
+rules_text: Destroy target artifact, enchantment, or creature with flying. => Destroy target creature with flying.
+If you control three or more tapped creatures, put a +1/+1 counter on target creature you control.
+flavor_text: [i][/i] => [i]Some of the more unfortunate Deerfolk understand that their societal standing is in fact, the empire's fault, and not any scapegoat they may claim it to be.[/i]
+
+CZ18 — 2c Boar Creature
+cost: {B}{R} => {2}{B}{R}
+rules_text:  => Haste
+Whenever this creature becomes blocked it deals 1 damage to the player or planeswalker its attacking.
+flavor_text: [i] [/i] => [i][/i]
+pt:  => 3/3
+
+CZ20 — 2c Elk Creature
+cost: {G}{W} => {1}{G}{W}
+rules_text:  => When this creature enters, you gain 2 life.
+{T}: Target creature you control gains lifelink until end of turn.
+pt:  => 2/2
+
+
+VERSION 2 CHANGELOG
 ====================
 
 CL06 — _ Castle added.

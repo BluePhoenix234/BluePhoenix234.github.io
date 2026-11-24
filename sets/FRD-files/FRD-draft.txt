@@ -364,7 +364,7 @@
 			"name": "CZ07 — Corvidian Spell",
 			"rarity": "common",
 			"mana_cost": "{2/R}{2/U}{2/B}",
-			"type": "Artifact",
+			"type": "Artifact — Part",
 			"collector_number": "248",
 			"image_uris": {
 				"en": "https://bluephoenix234.github.io/sets/FRD-files/img/37.jpg"
@@ -483,8 +483,8 @@
 		{
 			"name": "CB11 — Cornered Ferocity",
 			"rarity": "common",
-			"mana_cost": "{2}{B}",
-			"type": "Sorcery",
+			"mana_cost": "{1}{B}",
+			"type": "Instant",
 			"collector_number": "74",
 			"image_uris": {
 				"en": "https://bluephoenix234.github.io/sets/FRD-files/img/49.jpg"
@@ -551,10 +551,10 @@
 			}
 		},
 		{
-			"name": "CZ12 —",
+			"name": "CZ12 — 2c Corvid Spell",
 			"rarity": "common",
 			"mana_cost": "{U}{R}",
-			"type": "Artifact",
+			"type": "Artifact — Part",
 			"collector_number": "166",
 			"image_uris": {
 				"en": "https://bluephoenix234.github.io/sets/FRD-files/img/56.jpg"
@@ -714,7 +714,7 @@
 			"name": "CR13 — R Corvid Card 4",
 			"rarity": "common",
 			"mana_cost": "{2}{R}",
-			"type": "Artifact",
+			"type": "Artifact — Part",
 			"collector_number": "107",
 			"image_uris": {
 				"en": "https://bluephoenix234.github.io/sets/FRD-files/img/72.jpg"
@@ -863,7 +863,7 @@
 		{
 			"name": "CG11 — Imperial _",
 			"rarity": "common",
-			"mana_cost": "{1}{G}",
+			"mana_cost": "{G}",
 			"type": "Sorcery",
 			"collector_number": "136",
 			"image_uris": {
@@ -903,7 +903,7 @@
 		{
 			"name": "CG12 — G Elk Card 4",
 			"rarity": "common",
-			"mana_cost": "{2}{G}",
+			"mana_cost": "{1}{G}",
 			"type": "Instant",
 			"collector_number": "137",
 			"image_uris": {
@@ -913,7 +913,7 @@
 		{
 			"name": "CZ18 — 2c Boar Creature",
 			"rarity": "common",
-			"mana_cost": "{B}{R}",
+			"mana_cost": "{2}{B}{R}",
 			"type": "Creature — Boar Shaman",
 			"collector_number": "169",
 			"image_uris": {
@@ -933,7 +933,7 @@
 		{
 			"name": "CZ20 — 2c Elk Creature",
 			"rarity": "common",
-			"mana_cost": "{G}{W}",
+			"mana_cost": "{1}{G}{W}",
 			"type": "Creature — Elk Citizen",
 			"collector_number": "170",
 			"image_uris": {
@@ -1259,76 +1259,6 @@
 			"image_uris": {
 				"en": "https://bluephoenix234.github.io/sets/FRD-files/img/258.jpg"
 			}
-		},
-		{
-			"name": "Elk Citizen",
-			"rarity": "common",
-			"mana_cost": "",
-			"type": "Token Creature — Elk Citizen",
-			"collector_number": "4",
-			"image_uris": {
-				"en": "https://bluephoenix234.github.io/sets/FRD-files/img/259.jpg"
-			}
-		},
-		{
-			"name": "Weapon",
-			"rarity": "common",
-			"mana_cost": "",
-			"type": "Token Artifact — Equipment",
-			"collector_number": "5",
-			"image_uris": {
-				"en": "https://bluephoenix234.github.io/sets/FRD-files/img/260.jpg"
-			}
-		},
-		{
-			"name": "Blessing",
-			"rarity": "common",
-			"mana_cost": "",
-			"type": "Enchantment — Aura",
-			"collector_number": "1",
-			"image_uris": {
-				"en": "https://bluephoenix234.github.io/sets/FRD-files/img/261.jpg"
-			}
-		},
-		{
-			"name": "Weapon",
-			"rarity": "common",
-			"mana_cost": "",
-			"type": "Token Artifact — Equipment",
-			"collector_number": "6",
-			"image_uris": {
-				"en": "https://bluephoenix234.github.io/sets/FRD-files/img/274.jpg"
-			}
-		},
-		{
-			"name": "Weapon",
-			"rarity": "common",
-			"mana_cost": "",
-			"type": "Token Artifact — Equipment",
-			"collector_number": "7",
-			"image_uris": {
-				"en": "https://bluephoenix234.github.io/sets/FRD-files/img/275.jpg"
-			}
-		},
-		{
-			"name": "Bird Bard",
-			"rarity": "common",
-			"mana_cost": "",
-			"type": "Token Creature — Bird Bard",
-			"collector_number": "3",
-			"image_uris": {
-				"en": "https://bluephoenix234.github.io/sets/FRD-files/img/276.jpg"
-			}
-		},
-		{
-			"name": "Dog Knight",
-			"rarity": "common",
-			"mana_cost": "",
-			"type": "Token Creature — Dog Knight",
-			"collector_number": "2",
-			"image_uris": {
-				"en": "https://bluephoenix234.github.io/sets/FRD-files/img/277.jpg"
-			}
 		}
 	]
 
@@ -1405,7 +1335,7 @@
 	5 CB15 — Corvidian Equipment
 	5 CZ09 — Boar Spell
 	5 CZ10 — Peacock Spell
-	5 CZ12 —
+	5 CZ12 — 2c Corvid Spell
 	5 CZ11 — Wit-Wield Spirits
 	5 CR01 — R Boar Card 1
 	5 CR02 — R Peacock Card 1
