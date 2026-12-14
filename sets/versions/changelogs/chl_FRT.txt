@@ -1,4 +1,110 @@
-﻿VERSION 48 CHANGELOG
+﻿VERSION 49 CHANGELOG
+====================
+
+Frontline Rejuvenator added.
+Venomous Repurpose added.
+
+Frontline Rejuvinator removed.
+Venemous Repurpose removed.
+
+Feathered Acolyte
+rules_text: Flying, lifelink
+[i]D[i]evout[/i] —[/i] As long as you control three or more enchantments, this creature gets +1/+1. => Flying
+[i]D[i]evout[/i] —[/i] As long as you control three or more enchantments, this creature gets +1/+1 and has lifelink.
+
+Dusktouched Seeker
+rules_text: Flying
+When this creature enters, return target noncreature enchantment card from your graveyard to your hand.
+[i]Devout[/i] — As long as you control three or more enchantments, this creature has ward {2}. [i](Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {2}.)[/i] => Flying
+When this creature enters, return target enchantment card not named Dusktouched Seeker from your graveyard to your hand.
+[i]Devout[/i] — As long as you control three or more enchantments, this creature has ward {2}. [i](Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {2}.)[/i]
+
+Downpour Leviathan
+rules_text: Ward {2} [i](Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {2}.)[/i]
+When this creature attacks, surveil 2. If two cards were put into your graveyard this way, this creature can't be blocked until end of turn. => Flying, ward {2} [i](Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {2}.)[/i]
+{3}{U}: This creature can't be blocked until end of turn.
+
+Wayfinder's Meditation
+rules_text: This spell costs {1} less to cast if you control a Cat.
+Scry 2, then draw 2 cards. => This spell costs {1} less to cast if you control a Cat.
+Scry 2, then draw two cards.
+
+Battlefield Finisher
+flavor_text: [i]“It's a lot easier to go unnoticed in the chaos of battle.” — _, Mercenary Boss [/i] => [i]“It's a lot easier to go unnoticed in the chaos of battle.”
+— _, Mercenary Boss [/i]
+
+Death-Wreathed Terror
+pt: 5/4 => 4/3
+
+Dark River Hiss
+cost: {2}{B} => {3}{B}
+
+Marauder's Fee
+rules_text: Choose one —
+• This spell deals 3 damage to target creature. Create a Weapon token. [i](It's an Equipment artifact with equip {2} and “Equipped creature gets +1/+1.”)[/i]
+• Destroy target artifact or enchantment and create a Treasure token. => Choose one —
+• Marauder's Fee deals 3 damage to target creature. Create a Weapon token. [i](It's an Equipment artifact with equip {2} and “Equipped creature gets +1/+1.”)[/i]
+• Destroy target artifact or enchantment and create a Treasure token.
+
+Brighthollow Guard
+rules_text: Reach
+[i]Guardian[/i] — {3}{G}: Put a +1/+1 counter on this creature. Activate only if you control a creature with power less than this creature's power. => Reach
+[i]Guardian[/i] — {2}{G}: Put a +1/+1 counter on this creature. Activate only if you control a creature with power less than this creature's power.
+
+Watchful Game Tracker
+rules_text: Vigilance
+When this creature enters, mill three cards. Put a land or creature card from among the milled cards into your hand. => When this creature enters, mill three cards. Put a land or creature card from among the milled cards into your hand.
+
+Surge of Might
+rules_text: Flash
+Enchant creature
+Enchanted creature you control gets +2/+2.
+When this enchantment enters, enchanted creature gains indestructible until end of turn. => Flash
+Enchant creature you control.
+Enchanted creature gets +2/+2.
+When this enchantment enters, enchanted creature gains indestructible until end of turn.
+
+Rally-Legion Requisition
+rules_text: Look at the top five cards of your library. You may reveal a creature card from among them and put it into your hand. Put the rest on the bottom of your library in a random order. If you didn't put a card into your hand this way, or if you control an Elephant, draw a card. => Look at the top five cards of your library. You may reveal a creature card from among them and put it into your hand. Put the rest into your graveyard. If you didn't put a card into your hand this way, or if you control an Elephant, draw a card.
+
+Feline Instinct
+rules_text: Destroy target artifact, enchantment, or creature with flying.
+If you control a Cat, gain 2 life. => Destroy target artifact, enchantment, or creature with flying.
+If you control a Cat, you gain 2 life.
+
+Wilderness Cultivator
+rules_text: When this creature enters, if you control a creature with a counter on it, surveil 2. Then you may return a land card from your graveyard into your hand. => Vigilance
+When this creature enters, if you control a creature with a counter on it, surveil 2. Then you may return a land card from your graveyard into your hand.
+
+River-Cloak Thief
+pt: 2/2 => 3/3
+
+Stream-Warden Guide
+rules_text: Vigilance
+[i]Guardian[/i] — At the beginning of combat on your turn, target creature with power less than this creature's power becomes unblockable until end of turn. => Vigilance
+[i]Guardian[/i] — At the beginning of combat on your turn, target creature with power less than this creature's power cannot be blocked until end of turn.
+
+Mind-Honed Mentor
+rules_text: [i]Guardian[/i] — {1}{U}, {T}: Draw a card. Activate this ability only if you control a creature with power less than this creature's power. => [i]Guardian[/i] — 2{U}, {T}: Draw a card. Activate this ability only if you control a creature with power less than this creature's power.
+pt: 3/4 => 2/4
+
+Grovekeeper Monument
+rules_text: At the beginning of your upkeep, you may put a creature card with mana value less than or equal to the number of lands you control from your hand onto the battlefield.
+{1}{G}, {T}: Target land you control becomes an X/X Elemental creature until end of turn, where X is the number of lands you control. It's still a land. => At the beginning of your end step, you may put a creature card with mana value less than or equal to the number of lands you control from your hand onto the battlefield.
+{1}{G}, {T}: Target land you control becomes an X/X Elemental creature until end of turn, where X is the number of lands you control. It's still a land.
+
+Outskirts Inquisitor
+rules_text: Menace
+[i]Devout[/i] — At the beginning of your end step, create a Blessing token attached to a nonland permanent you control. If you control three or more enchantments, you may instead gain 3 and have each opponent lose 3 life. => Menace
+[i]Devout[/i] — At the beginning of your end step, create a Blessing token attached to a nonland permanent you control. If you control three or more enchantments, you may instead gain 3 life and have each opponent lose 3 life.
+
+Bloodboiling Retribution
+rules_text: When this enchantment enters, you may destroy up to one target creature.
+Whenever a creature you control dies, untap target creature you control. It gets +2/+0 and gains first strike until the end of your turn. => When this enchantment enters, you may destroy up to one target creature.
+Whenever a creature you control dies, untap target creature you control. It gets +2/+0 and gains first strike until your next end step.
+
+
+VERSION 48 CHANGELOG
 ====================
 
 Wind-Scarred Crag added.

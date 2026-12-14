@@ -5,7 +5,7 @@
 			<name>FRT</name>
 			<longname>Felidea: Rising Tensions</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-11-06</releasedate>
+			<releasedate>2026-12-13</releasedate>
 		</set>
 	</sets>
 	<cards>
@@ -28,8 +28,8 @@ When this land enters, you gain 1 life.
 		</card>
 		<card>
 			<name>Feathered Acolyte</name>
-			<text>Flying, lifelink
-Devout — As long as you control three or more enchantments, this creature gets +1/+1.</text>
+			<text>Flying
+Devout — As long as you control three or more enchantments, this creature gets +1/+1 and has lifelink.</text>
 			<set rarity="common" picurl="https://bluephoenix234.github.io/sets/FRT-files/img/1.jpg" num="12">FRT</set>
 			<prop>
 				<layout>normal</layout>
@@ -289,7 +289,7 @@ Choose one. If the additional cost was paid, you may choose both instead.
 			<tablerow>3</tablerow>
 		</card>
 		<card>
-			<name>Frontline Rejuvinator</name>
+			<name>Frontline Rejuvenator</name>
 			<text>Stampede 1 (Whenever this creature attacks, create a tapped and attacking 1/1 white Elephant Soldier creature token with a stun counter on it.)
 When this creature enters, untap up to three target creatures.</text>
 			<set rarity="common" picurl="https://bluephoenix234.github.io/sets/FRT-files/img/16.jpg" num="183">FRT</set>
@@ -309,7 +309,7 @@ When this creature enters, untap up to three target creatures.</text>
 		<card>
 			<name>Dusktouched Seeker</name>
 			<text>Flying
-When this creature enters, return target noncreature enchantment card from your graveyard to your hand.
+When this creature enters, return target enchantment card not named Dusktouched Seeker from your graveyard to your hand.
 Devout — As long as you control three or more enchantments, this creature has ward {2}. (Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {2}.)</text>
 			<set rarity="common" picurl="https://bluephoenix234.github.io/sets/FRT-files/img/17.jpg" num="175">FRT</set>
 			<prop>
@@ -451,8 +451,8 @@ When this creature enters the battlefield, tap target creature and put a stun co
 		</card>
 		<card>
 			<name>Downpour Leviathan</name>
-			<text>Ward {2} (Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {2}.)
-When this creature attacks, surveil 2. If two cards were put into your graveyard this way, this creature can&apos;t be blocked until end of turn.</text>
+			<text>Flying, ward {2} (Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {2}.)
+{3}{U}: This creature can&apos;t be blocked until end of turn.</text>
 			<set rarity="common" picurl="https://bluephoenix234.github.io/sets/FRT-files/img/25.jpg" num="39">FRT</set>
 			<prop>
 				<layout>normal</layout>
@@ -558,7 +558,7 @@ Enchanted creature doesn&apos;t untap during its controller&apos;s untap step.</
 		<card>
 			<name>Wayfinder&apos;s Meditation</name>
 			<text>This spell costs {1} less to cast if you control a Cat.
-Scry 2, then draw 2 cards.</text>
+Scry 2, then draw two cards.</text>
 			<set rarity="common" picurl="https://bluephoenix234.github.io/sets/FRT-files/img/31.jpg" num="63">FRT</set>
 			<prop>
 				<layout>normal</layout>
@@ -830,7 +830,7 @@ Whenever this creature becomes blocked, target opponent loses 2 life and you gai
 				<cmc>6</cmc>
 				<colors>B</colors>
 				<coloridentity>B</coloridentity>
-				<pt>5/4</pt>
+				<pt>4/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -930,8 +930,8 @@ Whenever a creature you control becomes blocked, target blocking creature gets -
 				<side>front</side>
 				<type>Enchantment</type>
 				<maintype>Enchantment</maintype>
-				<manacost>2B</manacost>
-				<cmc>3</cmc>
+				<manacost>3B</manacost>
+				<cmc>4</cmc>
 				<colors>B</colors>
 				<coloridentity>B</coloridentity>
 			</prop>
@@ -957,7 +957,7 @@ Equip {1}</text>
 		<card>
 			<name>Marauder&apos;s Fee</name>
 			<text>Choose one —
-• This spell deals 3 damage to target creature. Create a Weapon token. (It&apos;s an Equipment artifact with equip {2} and &quot;Equipped creature gets +1/+1.&quot;)
+• Marauder&apos;s Fee deals 3 damage to target creature. Create a Weapon token. (It&apos;s an Equipment artifact with equip {2} and &quot;Equipped creature gets +1/+1.&quot;)
 • Destroy target artifact or enchantment and create a Treasure token.</text>
 			<set rarity="common" picurl="https://bluephoenix234.github.io/sets/FRT-files/img/54.jpg" num="193">FRT</set>
 			<prop>
@@ -1414,7 +1414,7 @@ Enchanted creature has lifelink and gets +1/+1 for each color it shares with thi
 		<card>
 			<name>Brighthollow Guard</name>
 			<text>Reach
-Guardian — {3}{G}: Put a +1/+1 counter on this creature. Activate only if you control a creature with power less than this creature&apos;s power.</text>
+Guardian — {2}{G}: Put a +1/+1 counter on this creature. Activate only if you control a creature with power less than this creature&apos;s power.</text>
 			<set rarity="common" picurl="https://bluephoenix234.github.io/sets/FRT-files/img/80.jpg" num="128">FRT</set>
 			<prop>
 				<layout>normal</layout>
@@ -1449,8 +1449,7 @@ Ferocious — {2}{G}: This creature gets +0/+1 until end of turn and fights targ
 		</card>
 		<card>
 			<name>Watchful Game Tracker</name>
-			<text>Vigilance
-When this creature enters, mill three cards. Put a land or creature card from among the milled cards into your hand.</text>
+			<text>When this creature enters, mill three cards. Put a land or creature card from among the milled cards into your hand.</text>
 			<set rarity="common" picurl="https://bluephoenix234.github.io/sets/FRT-files/img/82.jpg" num="155">FRT</set>
 			<prop>
 				<layout>normal</layout>
@@ -1502,7 +1501,7 @@ Whenever this creature becomes the target of a spell or ability an opponent cont
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>Venemous Repurpose</name>
+			<name>Venomous Repurpose</name>
 			<text>Target creature you control fights target creature you don&apos;t control. Then, put a deathtouch counter on the creature you control.</text>
 			<set rarity="common" picurl="https://bluephoenix234.github.io/sets/FRT-files/img/85.jpg" num="154">FRT</set>
 			<prop>
@@ -1520,8 +1519,8 @@ Whenever this creature becomes the target of a spell or ability an opponent cont
 		<card>
 			<name>Surge of Might</name>
 			<text>Flash
-Enchant creature
-Enchanted creature you control gets +2/+2.
+Enchant creature you control.
+Enchanted creature gets +2/+2.
 When this enchantment enters, enchanted creature gains indestructible until end of turn.</text>
 			<set rarity="common" picurl="https://bluephoenix234.github.io/sets/FRT-files/img/86.jpg" num="151">FRT</set>
 			<prop>
@@ -1538,7 +1537,7 @@ When this enchantment enters, enchanted creature gains indestructible until end 
 		</card>
 		<card>
 			<name>Rally-Legion Requisition</name>
-			<text>Look at the top five cards of your library. You may reveal a creature card from among them and put it into your hand. Put the rest on the bottom of your library in a random order. If you didn&apos;t put a card into your hand this way, or if you control an Elephant, draw a card.</text>
+			<text>Look at the top five cards of your library. You may reveal a creature card from among them and put it into your hand. Put the rest into your graveyard. If you didn&apos;t put a card into your hand this way, or if you control an Elephant, draw a card.</text>
 			<set rarity="common" picurl="https://bluephoenix234.github.io/sets/FRT-files/img/87.jpg" num="148">FRT</set>
 			<prop>
 				<layout>normal</layout>
@@ -1605,7 +1604,7 @@ Ferocious — If you control a creature with power 4 or greater, put an addition
 		<card>
 			<name>Feline Instinct</name>
 			<text>Destroy target artifact, enchantment, or creature with flying.
-If you control a Cat, gain 2 life.</text>
+If you control a Cat, you gain 2 life.</text>
 			<set rarity="common" picurl="https://bluephoenix234.github.io/sets/FRT-files/img/91.jpg" num="134">FRT</set>
 			<prop>
 				<layout>normal</layout>
@@ -1657,7 +1656,8 @@ Enchanted creature has first strike and gets +1/+1 for each color it shares with
 		</card>
 		<card>
 			<name>Wilderness Cultivator</name>
-			<text>When this creature enters, if you control a creature with a counter on it, surveil 2. Then you may return a land card from your graveyard into your hand.</text>
+			<text>Vigilance
+When this creature enters, if you control a creature with a counter on it, surveil 2. Then you may return a land card from your graveyard into your hand.</text>
 			<set rarity="common" picurl="https://bluephoenix234.github.io/sets/FRT-files/img/94.jpg" num="236">FRT</set>
 			<prop>
 				<layout>normal</layout>
@@ -1914,14 +1914,14 @@ Ferocious — Whenever this creature deals combat damage to a player, if you con
 				<cmc>3</cmc>
 				<colors>U</colors>
 				<coloridentity>U</coloridentity>
-				<pt>2/2</pt>
+				<pt>3/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
 			<name>Stream-Warden Guide</name>
 			<text>Vigilance
-Guardian — At the beginning of combat on your turn, target creature with power less than this creature&apos;s power becomes unblockable until end of turn.</text>
+Guardian — At the beginning of combat on your turn, target creature with power less than this creature&apos;s power cannot be blocked until end of turn.</text>
 			<set rarity="uncommon" picurl="https://bluephoenix234.github.io/sets/FRT-files/img/109.jpg" num="61">FRT</set>
 			<prop>
 				<layout>normal</layout>
@@ -2823,7 +2823,7 @@ Devout — At the beginning of your upkeep, if you control three or more enchant
 		</card>
 		<card>
 			<name>Mind-Honed Mentor</name>
-			<text>Guardian — {1}{U}, {T}: Draw a card. Activate this ability only if you control a creature with power less than this creature&apos;s power.</text>
+			<text>Guardian — 2{U}, {T}: Draw a card. Activate this ability only if you control a creature with power less than this creature&apos;s power.</text>
 			<set rarity="common" picurl="https://bluephoenix234.github.io/sets/FRT-files/img/160.jpg" num="50">FRT</set>
 			<prop>
 				<layout>normal</layout>
@@ -2834,7 +2834,7 @@ Devout — At the beginning of your upkeep, if you control three or more enchant
 				<cmc>4</cmc>
 				<colors>U</colors>
 				<coloridentity>U</coloridentity>
-				<pt>3/4</pt>
+				<pt>2/4</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -3435,7 +3435,7 @@ Whenever a creature an opponent controls dies, if it was dealt damage by a creat
 		</card>
 		<card>
 			<name>Grovekeeper Monument</name>
-			<text>At the beginning of your upkeep, you may put a creature card with mana value less than or equal to the number of lands you control from your hand onto the battlefield.
+			<text>At the beginning of your end step, you may put a creature card with mana value less than or equal to the number of lands you control from your hand onto the battlefield.
 {1}{G}, {T}: Target land you control becomes an X/X Elemental creature until end of turn, where X is the number of lands you control. It&apos;s still a land.</text>
 			<set rarity="mythic" picurl="https://bluephoenix234.github.io/sets/FRT-files/img/194.jpg" num="137">FRT</set>
 			<prop>
@@ -4198,7 +4198,7 @@ At the beginning of your end step, you may put a +1/+1 counter on another target
 		<card>
 			<name>Outskirts Inquisitor</name>
 			<text>Menace
-Devout — At the beginning of your end step, create a Blessing token attached to a nonland permanent you control. If you control three or more enchantments, you may instead gain 3 and have each opponent lose 3 life.</text>
+Devout — At the beginning of your end step, create a Blessing token attached to a nonland permanent you control. If you control three or more enchantments, you may instead gain 3 life and have each opponent lose 3 life.</text>
 			<set rarity="rare" picurl="https://bluephoenix234.github.io/sets/FRT-files/img/237.jpg" num="207">FRT</set>
 			<prop>
 				<layout>normal</layout>
@@ -4634,7 +4634,7 @@ Enchanted permanent has ward {1}. (Whenever this permanent becomes the target of
 		<card>
 			<name>Bloodboiling Retribution</name>
 			<text>When this enchantment enters, you may destroy up to one target creature.
-Whenever a creature you control dies, untap target creature you control. It gets +2/+0 and gains first strike until the end of your turn.</text>
+Whenever a creature you control dies, untap target creature you control. It gets +2/+0 and gains first strike until your next end step.</text>
 			<set rarity="mythic" picurl="https://bluephoenix234.github.io/sets/FRT-files/img/262.jpg" num="165">FRT</set>
 			<prop>
 				<layout>normal</layout>

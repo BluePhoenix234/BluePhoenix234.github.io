@@ -161,7 +161,7 @@
 			}
 		},
 		{
-			"name": "Frontline Rejuvinator",
+			"name": "Frontline Rejuvenator",
 			"rarity": "common",
 			"mana_cost": "{2/R}{2/G}{2/W}",
 			"type": "Creature — Elephant Soldier Cleric",
@@ -523,7 +523,7 @@
 		{
 			"name": "Dark River Hiss",
 			"rarity": "common",
-			"mana_cost": "{2}{B}",
+			"mana_cost": "{3}{B}",
 			"type": "Enchantment",
 			"collector_number": "68",
 			"image_uris": {
@@ -851,7 +851,7 @@
 			}
 		},
 		{
-			"name": "Venemous Repurpose",
+			"name": "Venomous Repurpose",
 			"rarity": "common",
 			"mana_cost": "{1}{G}",
 			"type": "Instant",
@@ -3141,7 +3141,7 @@
 	5 Blessed Talon Sigil
 	5 Glorious Stampede
 	5 Reckless Inventory
-	5 Frontline Rejuvinator
+	5 Frontline Rejuvenator
 	5 Dusktouched Seeker
 	5 Dagger-Bite Stalker
 	5 Blood-Bound Mercenaries
@@ -3209,7 +3209,7 @@
 	5 Watchful Game Tracker
 	5 Mighty Deserter
 	5 Surge-Seeker Wurm
-	5 Venemous Repurpose
+	5 Venomous Repurpose
 	5 Surge of Might
 	5 Rally-Legion Requisition
 	5 Stomper-Legion Hammer
